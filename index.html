@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>موقعي الخاص</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; background: #ffe6e6; text-align: center; padding: 50px; }
+        .login-box, .content { background: white; padding: 20px; border-radius: 10px; display: inline-block; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .content { display: none; width: 80%; max-width: 600px; }
+        input { padding: 10px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; font-size: 16px; background: #ff4d4d; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        img { width: 100%; max-width: 300px; border-radius: 10px; margin: 10px 0; }
+        audio { width: 100%; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <!-- شاشة كلمة المرور -->
+    <div class="login-box" id="loginBox">
+        <h2>أدخل كلمة المرور للدخول</h2>
+        <input type="password" id="passInput" placeholder="كلمة المرور">
+        <br><br>
+        <button onclick="checkPassword()">دخول</button>
+    </div>
+
+    <!-- محتوى الموقع -->
+    <div class="content" id="mainContent">
+        <h1> ❤️    18-8-2026     ❤️</h1>
+        <p>التاريخ ده هيفضل تاريخ ميتنسيش عشان ظهرت في حياتي احسن انسانه من ضمن بنات العالم كلو.</p>
+
+        <!-- مكان الصورة (تأكد من اسم ومكان الصورة في مجلد images) -->
+        <img src="photo1.jpeg" alt="صورتنا">
+       <img src="photo2.jpeg" alt="صورتنا">
+
+        <br>
+
+        <!-- مكان الأغنية (تأكد من اسم ومكان الأغنية في مجلد audio) -->
+        <audio controls>
+            <source src="audio/song.mp3" type="audio/mp3">
+            متصفحك لا يدعم تشغيل الصوت
+        </audio>
+    </div>
+
+    <script>
+        function checkPassword() {
+            // غير كلمة "Rody189" إلى كلمة المرور التي تريدها
+            var password = document.getElementById("passInput").value;
+            if (password === "Rody189") {
+                document.getElementById("loginBox").style.display = "none";
+                document.getElementById("mainContent").style.display = "inline-block";
+            } else {
+                alert("كلمة المرور غير صحيحة!");
+            }
+        }
+    </script>
+
+</body>
+</html>
